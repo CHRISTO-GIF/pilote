@@ -1,0 +1,2187 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.62,
+  "text": "Tu veux te lancer dans l'installation des panneaux solaires,",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.24,
+    "w": " Tu"
+   },
+   {
+    "start": 0.24,
+    "end": 0.36,
+    "w": " veux"
+   },
+   {
+    "start": 0.36,
+    "end": 0.54,
+    "w": " te"
+   },
+   {
+    "start": 0.54,
+    "end": 0.82,
+    "w": " lancer"
+   },
+   {
+    "start": 0.82,
+    "end": 0.94,
+    "w": " dans"
+   },
+   {
+    "start": 0.94,
+    "end": 1.06,
+    "w": " l"
+   },
+   {
+    "start": 1.06,
+    "end": 1.52,
+    "w": "'installation"
+   },
+   {
+    "start": 1.52,
+    "end": 1.7,
+    "w": " des"
+   },
+   {
+    "start": 1.7,
+    "end": 1.98,
+    "w": " panneaux"
+   },
+   {
+    "start": 1.98,
+    "end": 2.62,
+    "w": " solaires,"
+   }
+  ]
+ },
+ {
+  "start": 2.68,
+  "end": 4.24,
+  "text": "mais tu ne sais pas par où commencer.",
+  "words": [
+   {
+    "start": 2.68,
+    "end": 2.94,
+    "w": " mais"
+   },
+   {
+    "start": 2.94,
+    "end": 3.06,
+    "w": " tu"
+   },
+   {
+    "start": 3.06,
+    "end": 3.16,
+    "w": " ne"
+   },
+   {
+    "start": 3.16,
+    "end": 3.26,
+    "w": " sais"
+   },
+   {
+    "start": 3.26,
+    "end": 3.46,
+    "w": " pas"
+   },
+   {
+    "start": 3.46,
+    "end": 3.66,
+    "w": " par"
+   },
+   {
+    "start": 3.66,
+    "end": 3.88,
+    "w": " où"
+   },
+   {
+    "start": 3.88,
+    "end": 4.24,
+    "w": " commencer."
+   }
+  ]
+ },
+ {
+  "start": 5.06,
+  "end": 6.34,
+  "text": "Tu fais déjà des installations,",
+  "words": [
+   {
+    "start": 5.06,
+    "end": 5.18,
+    "w": " Tu"
+   },
+   {
+    "start": 5.18,
+    "end": 5.32,
+    "w": " fais"
+   },
+   {
+    "start": 5.32,
+    "end": 5.6,
+    "w": " déjà"
+   },
+   {
+    "start": 5.6,
+    "end": 5.84,
+    "w": " des"
+   },
+   {
+    "start": 5.84,
+    "end": 6.34,
+    "w": " installations,"
+   }
+  ]
+ },
+ {
+  "start": 6.74,
+  "end": 8.24,
+  "text": "mais le dimensionnement te dépasse",
+  "words": [
+   {
+    "start": 6.74,
+    "end": 6.86,
+    "w": " mais"
+   },
+   {
+    "start": 6.86,
+    "end": 7.12,
+    "w": " le"
+   },
+   {
+    "start": 7.12,
+    "end": 7.56,
+    "w": " dimensionnement"
+   },
+   {
+    "start": 7.56,
+    "end": 7.74,
+    "w": " te"
+   },
+   {
+    "start": 7.74,
+    "end": 8.24,
+    "w": " dépasse"
+   }
+  ]
+ },
+ {
+  "start": 8.24,
+  "end": 10.36,
+  "text": "et tes installations ne supportent pas les charges.",
+  "words": [
+   {
+    "start": 8.24,
+    "end": 8.62,
+    "w": " et"
+   },
+   {
+    "start": 8.62,
+    "end": 8.84,
+    "w": " tes"
+   },
+   {
+    "start": 8.84,
+    "end": 9.28,
+    "w": " installations"
+   },
+   {
+    "start": 9.28,
+    "end": 9.52,
+    "w": " ne"
+   },
+   {
+    "start": 9.52,
+    "end": 9.8,
+    "w": " supportent"
+   },
+   {
+    "start": 9.8,
+    "end": 9.9,
+    "w": " pas"
+   },
+   {
+    "start": 9.9,
+    "end": 10.08,
+    "w": " les"
+   },
+   {
+    "start": 10.08,
+    "end": 10.36,
+    "w": " charges."
+   }
+  ]
+ },
+ {
+  "start": 11.68,
+  "end": 13.36,
+  "text": "Tu veux faire de l'électricité bâtiment,",
+  "words": [
+   {
+    "start": 11.68,
+    "end": 11.8,
+    "w": " Tu"
+   },
+   {
+    "start": 11.8,
+    "end": 11.94,
+    "w": " veux"
+   },
+   {
+    "start": 11.94,
+    "end": 12.16,
+    "w": " faire"
+   },
+   {
+    "start": 12.16,
+    "end": 12.28,
+    "w": " de"
+   },
+   {
+    "start": 12.28,
+    "end": 12.36,
+    "w": " l"
+   },
+   {
+    "start": 12.36,
+    "end": 12.86,
+    "w": "'électricité"
+   },
+   {
+    "start": 12.86,
+    "end": 13.36,
+    "w": " bâtiment,"
+   }
+  ]
+ },
+ {
+  "start": 13.72,
+  "end": 15.26,
+  "text": "mais tu ne maîtrises pas les câblages.",
+  "words": [
+   {
+    "start": 13.72,
+    "end": 13.82,
+    "w": " mais"
+   },
+   {
+    "start": 13.82,
+    "end": 13.98,
+    "w": " tu"
+   },
+   {
+    "start": 13.98,
+    "end": 14.04,
+    "w": " ne"
+   },
+   {
+    "start": 14.04,
+    "end": 14.28,
+    "w": " maîtrises"
+   },
+   {
+    "start": 14.28,
+    "end": 14.42,
+    "w": " pas"
+   },
+   {
+    "start": 14.42,
+    "end": 14.56,
+    "w": " les"
+   },
+   {
+    "start": 14.56,
+    "end": 15.26,
+    "w": " câblages."
+   }
+  ]
+ },
+ {
+  "start": 15.62,
+  "end": 18.06,
+  "text": "Simple allumage, double allumage, va et vient.",
+  "words": [
+   {
+    "start": 15.62,
+    "end": 15.76,
+    "w": " Simple"
+   },
+   {
+    "start": 15.76,
+    "end": 16.42,
+    "w": " allumage,"
+   },
+   {
+    "start": 16.66,
+    "end": 16.76,
+    "w": " double"
+   },
+   {
+    "start": 16.76,
+    "end": 17.4,
+    "w": " allumage,"
+   },
+   {
+    "start": 17.62,
+    "end": 17.7,
+    "w": " va"
+   },
+   {
+    "start": 17.7,
+    "end": 17.9,
+    "w": " et"
+   },
+   {
+    "start": 17.9,
+    "end": 18.06,
+    "w": " vient."
+   }
+  ]
+ },
+ {
+  "start": 18.86,
+  "end": 22.6,
+  "text": "Bref, tu veux apprendre l'électricité bâtiment et l'énergie solaire,",
+  "words": [
+   {
+    "start": 18.86,
+    "end": 19.3,
+    "w": " Bref,"
+   },
+   {
+    "start": 19.62,
+    "end": 19.68,
+    "w": " tu"
+   },
+   {
+    "start": 19.68,
+    "end": 19.86,
+    "w": " veux"
+   },
+   {
+    "start": 19.86,
+    "end": 20.16,
+    "w": " apprendre"
+   },
+   {
+    "start": 20.16,
+    "end": 20.28,
+    "w": " l"
+   },
+   {
+    "start": 20.28,
+    "end": 20.86,
+    "w": "'électricité"
+   },
+   {
+    "start": 20.86,
+    "end": 21.34,
+    "w": " bâtiment"
+   },
+   {
+    "start": 21.34,
+    "end": 21.56,
+    "w": " et"
+   },
+   {
+    "start": 21.56,
+    "end": 21.62,
+    "w": " l"
+   },
+   {
+    "start": 21.62,
+    "end": 21.9,
+    "w": "'énergie"
+   },
+   {
+    "start": 21.9,
+    "end": 22.6,
+    "w": " solaire,"
+   }
+  ]
+ },
+ {
+  "start": 22.8,
+  "end": 23.92,
+  "text": "sans savoir par où commencer.",
+  "words": [
+   {
+    "start": 22.8,
+    "end": 22.88,
+    "w": " sans"
+   },
+   {
+    "start": 22.88,
+    "end": 23.16,
+    "w": " savoir"
+   },
+   {
+    "start": 23.16,
+    "end": 23.38,
+    "w": " par"
+   },
+   {
+    "start": 23.38,
+    "end": 23.58,
+    "w": " où"
+   },
+   {
+    "start": 23.58,
+    "end": 23.92,
+    "w": " commencer."
+   }
+  ]
+ },
+ {
+  "start": 24.48,
+  "end": 25.74,
+  "text": "J'ai une bonne nouvelle pour toi.",
+  "words": [
+   {
+    "start": 24.48,
+    "end": 24.58,
+    "w": " J"
+   },
+   {
+    "start": 24.58,
+    "end": 24.66,
+    "w": "'ai"
+   },
+   {
+    "start": 24.66,
+    "end": 24.82,
+    "w": " une"
+   },
+   {
+    "start": 24.82,
+    "end": 24.98,
+    "w": " bonne"
+   },
+   {
+    "start": 24.98,
+    "end": 25.2,
+    "w": " nouvelle"
+   },
+   {
+    "start": 25.2,
+    "end": 25.44,
+    "w": " pour"
+   },
+   {
+    "start": 25.44,
+    "end": 25.74,
+    "w": " toi."
+   }
+  ]
+ },
+ {
+  "start": 26.48,
+  "end": 28.28,
+  "text": "Après avoir formé de nombreux jeunes autogos,",
+  "words": [
+   {
+    "start": 26.48,
+    "end": 26.7,
+    "w": " Après"
+   },
+   {
+    "start": 26.7,
+    "end": 27.04,
+    "w": " avoir"
+   },
+   {
+    "start": 27.04,
+    "end": 27.24,
+    "w": " formé"
+   },
+   {
+    "start": 27.24,
+    "end": 27.42,
+    "w": " de"
+   },
+   {
+    "start": 27.42,
+    "end": 27.62,
+    "w": " nombreux"
+   },
+   {
+    "start": 27.62,
+    "end": 27.82,
+    "w": " jeunes"
+   },
+   {
+    "start": 27.82,
+    "end": 28.28,
+    "w": " autogos,"
+   }
+  ]
+ },
+ {
+  "start": 28.56,
+  "end": 29.76,
+  "text": "j'ai décidé d'écrire un guide",
+  "words": [
+   {
+    "start": 28.56,
+    "end": 28.66,
+    "w": " j"
+   },
+   {
+    "start": 28.66,
+    "end": 28.8,
+    "w": "'ai"
+   },
+   {
+    "start": 28.8,
+    "end": 29.02,
+    "w": " décidé"
+   },
+   {
+    "start": 29.02,
+    "end": 29.18,
+    "w": " d"
+   },
+   {
+    "start": 29.18,
+    "end": 29.32,
+    "w": "'écrire"
+   },
+   {
+    "start": 29.32,
+    "end": 29.56,
+    "w": " un"
+   },
+   {
+    "start": 29.56,
+    "end": 29.76,
+    "w": " guide"
+   }
+  ]
+ },
+ {
+  "start": 29.76,
+  "end": 32.12,
+  "text": "pour tous ceux qui ne peuvent pas me rencontrer en personne,",
+  "words": [
+   {
+    "start": 29.76,
+    "end": 30.22,
+    "w": " pour"
+   },
+   {
+    "start": 30.22,
+    "end": 30.46,
+    "w": " tous"
+   },
+   {
+    "start": 30.46,
+    "end": 30.56,
+    "w": " ceux"
+   },
+   {
+    "start": 30.56,
+    "end": 30.66,
+    "w": " qui"
+   },
+   {
+    "start": 30.66,
+    "end": 30.76,
+    "w": " ne"
+   },
+   {
+    "start": 30.76,
+    "end": 30.88,
+    "w": " peuvent"
+   },
+   {
+    "start": 30.88,
+    "end": 31.04,
+    "w": " pas"
+   },
+   {
+    "start": 31.04,
+    "end": 31.16,
+    "w": " me"
+   },
+   {
+    "start": 31.16,
+    "end": 31.52,
+    "w": " rencontrer"
+   },
+   {
+    "start": 31.52,
+    "end": 31.64,
+    "w": " en"
+   },
+   {
+    "start": 31.64,
+    "end": 32.12,
+    "w": " personne,"
+   }
+  ]
+ },
+ {
+  "start": 32.58,
+  "end": 35.72,
+  "text": "qu'ils puissent apprendre et réussir leurs installations où qu'ils soient.",
+  "words": [
+   {
+    "start": 32.58,
+    "end": 32.66,
+    "w": " qu"
+   },
+   {
+    "start": 32.66,
+    "end": 32.74,
+    "w": "'ils"
+   },
+   {
+    "start": 32.74,
+    "end": 32.96,
+    "w": " puissent"
+   },
+   {
+    "start": 32.96,
+    "end": 33.4,
+    "w": " apprendre"
+   },
+   {
+    "start": 33.4,
+    "end": 33.76,
+    "w": " et"
+   },
+   {
+    "start": 33.76,
+    "end": 34.14,
+    "w": " réussir"
+   },
+   {
+    "start": 34.14,
+    "end": 34.34,
+    "w": " leurs"
+   },
+   {
+    "start": 34.34,
+    "end": 34.9,
+    "w": " installations"
+   },
+   {
+    "start": 34.9,
+    "end": 35.24,
+    "w": " où"
+   },
+   {
+    "start": 35.24,
+    "end": 35.32,
+    "w": " qu"
+   },
+   {
+    "start": 35.32,
+    "end": 35.46,
+    "w": "'ils"
+   },
+   {
+    "start": 35.46,
+    "end": 35.72,
+    "w": " soient."
+   }
+  ]
+ },
+ {
+  "start": 36.46,
+  "end": 39.72,
+  "text": "Ce guide, c'est mon livre, le livre de l'électricien pro.",
+  "words": [
+   {
+    "start": 36.46,
+    "end": 36.64,
+    "w": " Ce"
+   },
+   {
+    "start": 36.64,
+    "end": 36.98,
+    "w": " guide,"
+   },
+   {
+    "start": 37.3,
+    "end": 37.46,
+    "w": " c"
+   },
+   {
+    "start": 37.46,
+    "end": 37.5,
+    "w": "'est"
+   },
+   {
+    "start": 37.5,
+    "end": 37.64,
+    "w": " mon"
+   },
+   {
+    "start": 37.64,
+    "end": 38.02,
+    "w": " livre,"
+   },
+   {
+    "start": 38.32,
+    "end": 38.42,
+    "w": " le"
+   },
+   {
+    "start": 38.42,
+    "end": 38.7,
+    "w": " livre"
+   },
+   {
+    "start": 38.7,
+    "end": 38.86,
+    "w": " de"
+   },
+   {
+    "start": 38.86,
+    "end": 38.94,
+    "w": " l"
+   },
+   {
+    "start": 38.94,
+    "end": 39.48,
+    "w": "'électricien"
+   },
+   {
+    "start": 39.48,
+    "end": 39.72,
+    "w": " pro."
+   }
+  ]
+ },
+ {
+  "start": 40.26,
+  "end": 41.82,
+  "text": "Dans le module électricité bâtiment,",
+  "words": [
+   {
+    "start": 40.26,
+    "end": 40.36,
+    "w": " Dans"
+   },
+   {
+    "start": 40.36,
+    "end": 40.54,
+    "w": " le"
+   },
+   {
+    "start": 40.54,
+    "end": 40.76,
+    "w": " module"
+   },
+   {
+    "start": 40.76,
+    "end": 41.34,
+    "w": " électricité"
+   },
+   {
+    "start": 41.34,
+    "end": 41.82,
+    "w": " bâtiment,"
+   }
+  ]
+ },
+ {
+  "start": 42.2,
+  "end": 43.7,
+  "text": "je t'apprends les différents câblages,",
+  "words": [
+   {
+    "start": 42.2,
+    "end": 42.28,
+    "w": " je"
+   },
+   {
+    "start": 42.28,
+    "end": 42.44,
+    "w": " t"
+   },
+   {
+    "start": 42.44,
+    "end": 42.62,
+    "w": "'apprends"
+   },
+   {
+    "start": 42.62,
+    "end": 42.86,
+    "w": " les"
+   },
+   {
+    "start": 42.86,
+    "end": 43.06,
+    "w": " différents"
+   },
+   {
+    "start": 43.06,
+    "end": 43.7,
+    "w": " câblages,"
+   }
+  ]
+ },
+ {
+  "start": 43.94,
+  "end": 46.82,
+  "text": "les mesures de sécurité, les sections de câble à respecter,",
+  "words": [
+   {
+    "start": 43.94,
+    "end": 44.06,
+    "w": " les"
+   },
+   {
+    "start": 44.06,
+    "end": 44.22,
+    "w": " mesures"
+   },
+   {
+    "start": 44.22,
+    "end": 44.52,
+    "w": " de"
+   },
+   {
+    "start": 44.52,
+    "end": 44.92,
+    "w": " sécurité,"
+   },
+   {
+    "start": 45.32,
+    "end": 45.48,
+    "w": " les"
+   },
+   {
+    "start": 45.48,
+    "end": 45.68,
+    "w": " sections"
+   },
+   {
+    "start": 45.68,
+    "end": 45.9,
+    "w": " de"
+   },
+   {
+    "start": 45.9,
+    "end": 46.02,
+    "w": " câble"
+   },
+   {
+    "start": 46.02,
+    "end": 46.22,
+    "w": " à"
+   },
+   {
+    "start": 46.22,
+    "end": 46.82,
+    "w": " respecter,"
+   }
+  ]
+ },
+ {
+  "start": 47.0,
+  "end": 48.52,
+  "text": "les protections et la mise à la terre.",
+  "words": [
+   {
+    "start": 47.0,
+    "end": 47.22,
+    "w": " les"
+   },
+   {
+    "start": 47.22,
+    "end": 47.64,
+    "w": " protections"
+   },
+   {
+    "start": 47.64,
+    "end": 47.78,
+    "w": " et"
+   },
+   {
+    "start": 47.78,
+    "end": 47.88,
+    "w": " la"
+   },
+   {
+    "start": 47.88,
+    "end": 47.98,
+    "w": " mise"
+   },
+   {
+    "start": 47.98,
+    "end": 48.12,
+    "w": " à"
+   },
+   {
+    "start": 48.12,
+    "end": 48.32,
+    "w": " la"
+   },
+   {
+    "start": 48.32,
+    "end": 48.52,
+    "w": " terre."
+   }
+  ]
+ },
+ {
+  "start": 49.72,
+  "end": 51.24,
+  "text": "Dans le module énergie solaire,",
+  "words": [
+   {
+    "start": 49.72,
+    "end": 49.88,
+    "w": " Dans"
+   },
+   {
+    "start": 49.88,
+    "end": 50.12,
+    "w": " le"
+   },
+   {
+    "start": 50.12,
+    "end": 50.32,
+    "w": " module"
+   },
+   {
+    "start": 50.32,
+    "end": 50.7,
+    "w": " énergie"
+   },
+   {
+    "start": 50.7,
+    "end": 51.24,
+    "w": " solaire,"
+   }
+  ]
+ },
+ {
+  "start": 51.5,
+  "end": 52.94,
+  "text": "je t'apprends à dimensionner.",
+  "words": [
+   {
+    "start": 51.5,
+    "end": 51.64,
+    "w": " je"
+   },
+   {
+    "start": 51.64,
+    "end": 51.78,
+    "w": " t"
+   },
+   {
+    "start": 51.78,
+    "end": 51.94,
+    "w": "'apprends"
+   },
+   {
+    "start": 51.94,
+    "end": 52.12,
+    "w": " à"
+   },
+   {
+    "start": 52.12,
+    "end": 52.94,
+    "w": " dimensionner."
+   }
+  ]
+ },
+ {
+  "start": 52.98,
+  "end": 54.12,
+  "text": "Et c'est tellement simple.",
+  "words": [
+   {
+    "start": 52.98,
+    "end": 53.2,
+    "w": " Et"
+   },
+   {
+    "start": 53.2,
+    "end": 53.32,
+    "w": " c"
+   },
+   {
+    "start": 53.32,
+    "end": 53.36,
+    "w": "'est"
+   },
+   {
+    "start": 53.36,
+    "end": 53.66,
+    "w": " tellement"
+   },
+   {
+    "start": 53.66,
+    "end": 54.12,
+    "w": " simple."
+   }
+  ]
+ },
+ {
+  "start": 54.38,
+  "end": 56.94,
+  "text": "Je te donne un fichier Excel qui fait le calcul pour toi.",
+  "words": [
+   {
+    "start": 54.38,
+    "end": 54.58,
+    "w": " Je"
+   },
+   {
+    "start": 54.58,
+    "end": 54.76,
+    "w": " te"
+   },
+   {
+    "start": 54.76,
+    "end": 54.84,
+    "w": " donne"
+   },
+   {
+    "start": 54.84,
+    "end": 55.04,
+    "w": " un"
+   },
+   {
+    "start": 55.04,
+    "end": 55.34,
+    "w": " fichier"
+   },
+   {
+    "start": 55.34,
+    "end": 55.68,
+    "w": " Excel"
+   },
+   {
+    "start": 55.68,
+    "end": 55.9,
+    "w": " qui"
+   },
+   {
+    "start": 55.9,
+    "end": 56.0,
+    "w": " fait"
+   },
+   {
+    "start": 56.0,
+    "end": 56.22,
+    "w": " le"
+   },
+   {
+    "start": 56.22,
+    "end": 56.44,
+    "w": " calcul"
+   },
+   {
+    "start": 56.44,
+    "end": 56.68,
+    "w": " pour"
+   },
+   {
+    "start": 56.68,
+    "end": 56.94,
+    "w": " toi."
+   }
+  ]
+ },
+ {
+  "start": 56.94,
+  "end": 60.72,
+  "text": "Tu entres tes consommations et il te donne ton dimensionnement.",
+  "words": [
+   {
+    "start": 56.94,
+    "end": 57.44,
+    "w": " Tu"
+   },
+   {
+    "start": 57.44,
+    "end": 57.72,
+    "w": " entres"
+   },
+   {
+    "start": 57.72,
+    "end": 57.98,
+    "w": " tes"
+   },
+   {
+    "start": 57.98,
+    "end": 58.72,
+    "w": " consommations"
+   },
+   {
+    "start": 58.72,
+    "end": 59.14,
+    "w": " et"
+   },
+   {
+    "start": 59.14,
+    "end": 59.32,
+    "w": " il"
+   },
+   {
+    "start": 59.32,
+    "end": 59.46,
+    "w": " te"
+   },
+   {
+    "start": 59.46,
+    "end": 59.56,
+    "w": " donne"
+   },
+   {
+    "start": 59.56,
+    "end": 59.82,
+    "w": " ton"
+   },
+   {
+    "start": 59.82,
+    "end": 60.72,
+    "w": " dimensionnement."
+   }
+  ]
+ },
+ {
+  "start": 60.94,
+  "end": 64.22,
+  "text": "Même sans être du métier, tu dimensionnes facilement.",
+  "words": [
+   {
+    "start": 60.94,
+    "end": 61.16,
+    "w": " Même"
+   },
+   {
+    "start": 61.16,
+    "end": 61.4,
+    "w": " sans"
+   },
+   {
+    "start": 61.4,
+    "end": 61.58,
+    "w": " être"
+   },
+   {
+    "start": 61.58,
+    "end": 61.78,
+    "w": " du"
+   },
+   {
+    "start": 61.78,
+    "end": 62.26,
+    "w": " métier,"
+   },
+   {
+    "start": 62.58,
+    "end": 62.78,
+    "w": " tu"
+   },
+   {
+    "start": 62.78,
+    "end": 63.18,
+    "w": " dimensionnes"
+   },
+   {
+    "start": 63.18,
+    "end": 64.22,
+    "w": " facilement."
+   }
+  ]
+ },
+ {
+  "start": 67.16,
+  "end": 68.2,
+  "text": "Le dimensionnement,",
+  "words": [
+   {
+    "start": 67.16,
+    "end": 67.38,
+    "w": " Le"
+   },
+   {
+    "start": 67.38,
+    "end": 68.2,
+    "w": " dimensionnement,"
+   }
+  ]
+ },
+ {
+  "start": 68.52,
+  "end": 70.76,
+  "text": "c'est justement ce qui bloque la plupart des débutants.",
+  "words": [
+   {
+    "start": 68.52,
+    "end": 68.54,
+    "w": " c"
+   },
+   {
+    "start": 68.54,
+    "end": 68.6,
+    "w": "'est"
+   },
+   {
+    "start": 68.6,
+    "end": 69.02,
+    "w": " justement"
+   },
+   {
+    "start": 69.02,
+    "end": 69.18,
+    "w": " ce"
+   },
+   {
+    "start": 69.18,
+    "end": 69.4,
+    "w": " qui"
+   },
+   {
+    "start": 69.4,
+    "end": 69.54,
+    "w": " bloque"
+   },
+   {
+    "start": 69.54,
+    "end": 69.72,
+    "w": " la"
+   },
+   {
+    "start": 69.72,
+    "end": 69.94,
+    "w": " plupart"
+   },
+   {
+    "start": 69.94,
+    "end": 70.18,
+    "w": " des"
+   },
+   {
+    "start": 70.18,
+    "end": 70.76,
+    "w": " débutants."
+   }
+  ]
+ },
+ {
+  "start": 71.32,
+  "end": 73.44,
+  "text": "Résultat, des installations qui ne tiennent pas",
+  "words": [
+   {
+    "start": 71.32,
+    "end": 71.8,
+    "w": " Résultat,"
+   },
+   {
+    "start": 71.92,
+    "end": 72.2,
+    "w": " des"
+   },
+   {
+    "start": 72.2,
+    "end": 72.58,
+    "w": " installations"
+   },
+   {
+    "start": 72.58,
+    "end": 72.78,
+    "w": " qui"
+   },
+   {
+    "start": 72.78,
+    "end": 72.9,
+    "w": " ne"
+   },
+   {
+    "start": 72.9,
+    "end": 73.08,
+    "w": " tiennent"
+   },
+   {
+    "start": 73.08,
+    "end": 73.44,
+    "w": " pas"
+   }
+  ]
+ },
+ {
+  "start": 73.44,
+  "end": 75.6,
+  "text": "et un client qui t'appelle à 18 heures,",
+  "words": [
+   {
+    "start": 73.44,
+    "end": 73.7,
+    "w": " et"
+   },
+   {
+    "start": 73.7,
+    "end": 73.86,
+    "w": " un"
+   },
+   {
+    "start": 73.86,
+    "end": 74.04,
+    "w": " client"
+   },
+   {
+    "start": 74.04,
+    "end": 74.18,
+    "w": " qui"
+   },
+   {
+    "start": 74.18,
+    "end": 74.3,
+    "w": " t"
+   },
+   {
+    "start": 74.3,
+    "end": 74.6,
+    "w": "'appelle"
+   },
+   {
+    "start": 74.6,
+    "end": 74.9,
+    "w": " à"
+   },
+   {
+    "start": 74.9,
+    "end": 75.22,
+    "w": " 18"
+   },
+   {
+    "start": 75.22,
+    "end": 75.6,
+    "w": " heures,"
+   }
+  ]
+ },
+ {
+  "start": 75.8,
+  "end": 77.24,
+  "text": "mon installation ne fonctionne plus.",
+  "words": [
+   {
+    "start": 75.8,
+    "end": 76.0,
+    "w": " mon"
+   },
+   {
+    "start": 76.0,
+    "end": 76.4,
+    "w": " installation"
+   },
+   {
+    "start": 76.4,
+    "end": 76.56,
+    "w": " ne"
+   },
+   {
+    "start": 76.56,
+    "end": 76.86,
+    "w": " fonctionne"
+   },
+   {
+    "start": 76.86,
+    "end": 77.24,
+    "w": " plus."
+   }
+  ]
+ },
+ {
+  "start": 80.54,
+  "end": 83.74,
+  "text": "Avec mon livre, tu apprends à installer et à dimensionner",
+  "words": [
+   {
+    "start": 80.54,
+    "end": 80.76,
+    "w": " Avec"
+   },
+   {
+    "start": 80.76,
+    "end": 80.92,
+    "w": " mon"
+   },
+   {
+    "start": 80.92,
+    "end": 81.34,
+    "w": " livre,"
+   },
+   {
+    "start": 81.6,
+    "end": 81.78,
+    "w": " tu"
+   },
+   {
+    "start": 81.78,
+    "end": 82.16,
+    "w": " apprends"
+   },
+   {
+    "start": 82.16,
+    "end": 82.3,
+    "w": " à"
+   },
+   {
+    "start": 82.3,
+    "end": 82.58,
+    "w": " installer"
+   },
+   {
+    "start": 82.58,
+    "end": 82.82,
+    "w": " et"
+   },
+   {
+    "start": 82.82,
+    "end": 82.96,
+    "w": " à"
+   },
+   {
+    "start": 82.96,
+    "end": 83.74,
+    "w": " dimensionner"
+   }
+  ]
+ },
+ {
+  "start": 83.74,
+  "end": 85.8,
+  "text": "grâce à l'outil Excel que je te fournis.",
+  "words": [
+   {
+    "start": 83.74,
+    "end": 84.16,
+    "w": " grâce"
+   },
+   {
+    "start": 84.16,
+    "end": 84.26,
+    "w": " à"
+   },
+   {
+    "start": 84.26,
+    "end": 84.32,
+    "w": " l"
+   },
+   {
+    "start": 84.32,
+    "end": 84.5,
+    "w": "'outil"
+   },
+   {
+    "start": 84.5,
+    "end": 84.8,
+    "w": " Excel"
+   },
+   {
+    "start": 84.8,
+    "end": 84.94,
+    "w": " que"
+   },
+   {
+    "start": 84.94,
+    "end": 85.08,
+    "w": " je"
+   },
+   {
+    "start": 85.08,
+    "end": 85.26,
+    "w": " te"
+   },
+   {
+    "start": 85.26,
+    "end": 85.8,
+    "w": " fournis."
+   }
+  ]
+ },
+ {
+  "start": 85.98,
+  "end": 87.68,
+  "text": "Tout est réuni dans un seul kit",
+  "words": [
+   {
+    "start": 85.98,
+    "end": 86.12,
+    "w": " Tout"
+   },
+   {
+    "start": 86.12,
+    "end": 86.3,
+    "w": " est"
+   },
+   {
+    "start": 86.3,
+    "end": 86.72,
+    "w": " réuni"
+   },
+   {
+    "start": 86.72,
+    "end": 86.96,
+    "w": " dans"
+   },
+   {
+    "start": 86.96,
+    "end": 87.16,
+    "w": " un"
+   },
+   {
+    "start": 87.16,
+    "end": 87.34,
+    "w": " seul"
+   },
+   {
+    "start": 87.34,
+    "end": 87.68,
+    "w": " kit"
+   }
+  ]
+ },
+ {
+  "start": 87.68,
+  "end": 90.28,
+  "text": "et je reste disponible pour t'accompagner",
+  "words": [
+   {
+    "start": 87.68,
+    "end": 88.26,
+    "w": " et"
+   },
+   {
+    "start": 88.26,
+    "end": 88.42,
+    "w": " je"
+   },
+   {
+    "start": 88.42,
+    "end": 88.7,
+    "w": " reste"
+   },
+   {
+    "start": 88.7,
+    "end": 89.3,
+    "w": " disponible"
+   },
+   {
+    "start": 89.3,
+    "end": 89.48,
+    "w": " pour"
+   },
+   {
+    "start": 89.48,
+    "end": 89.58,
+    "w": " t"
+   },
+   {
+    "start": 89.58,
+    "end": 90.28,
+    "w": "'accompagner"
+   }
+  ]
+ },
+ {
+  "start": 90.28,
+  "end": 91.28,
+  "text": "si tu as des questions.",
+  "words": [
+   {
+    "start": 90.28,
+    "end": 90.6,
+    "w": " si"
+   },
+   {
+    "start": 90.6,
+    "end": 90.72,
+    "w": " tu"
+   },
+   {
+    "start": 90.72,
+    "end": 90.76,
+    "w": " as"
+   },
+   {
+    "start": 90.76,
+    "end": 90.92,
+    "w": " des"
+   },
+   {
+    "start": 90.92,
+    "end": 91.28,
+    "w": " questions."
+   }
+  ]
+ },
+ {
+  "start": 95.4,
+  "end": 97.62,
+  "text": "Le livre est actuellement en promotion.",
+  "words": [
+   {
+    "start": 95.4,
+    "end": 95.8,
+    "w": " Le"
+   },
+   {
+    "start": 95.8,
+    "end": 96.08,
+    "w": " livre"
+   },
+   {
+    "start": 96.08,
+    "end": 96.34,
+    "w": " est"
+   },
+   {
+    "start": 96.34,
+    "end": 96.72,
+    "w": " actuellement"
+   },
+   {
+    "start": 96.72,
+    "end": 96.94,
+    "w": " en"
+   },
+   {
+    "start": 96.94,
+    "end": 97.62,
+    "w": " promotion."
+   }
+  ]
+ },
+ {
+  "start": 97.98,
+  "end": 100.44,
+  "text": "Son prix normal, c'est 17 000 francs.",
+  "words": [
+   {
+    "start": 97.98,
+    "end": 98.12,
+    "w": " Son"
+   },
+   {
+    "start": 98.12,
+    "end": 98.28,
+    "w": " prix"
+   },
+   {
+    "start": 98.28,
+    "end": 98.78,
+    "w": " normal,"
+   },
+   {
+    "start": 99.22,
+    "end": 99.34,
+    "w": " c"
+   },
+   {
+    "start": 99.34,
+    "end": 99.36,
+    "w": "'est"
+   },
+   {
+    "start": 99.36,
+    "end": 99.68,
+    "w": " 17"
+   },
+   {
+    "start": 99.68,
+    "end": 99.84,
+    "w": " 000"
+   },
+   {
+    "start": 99.84,
+    "end": 100.44,
+    "w": " francs."
+   }
+  ]
+ },
+ {
+  "start": 100.6,
+  "end": 104.26,
+  "text": "Mais aujourd'hui, tu peux l'avoir à seulement 4 900 francs.",
+  "words": [
+   {
+    "start": 100.6,
+    "end": 100.78,
+    "w": " Mais"
+   },
+   {
+    "start": 100.78,
+    "end": 101.2,
+    "w": " aujourd"
+   },
+   {
+    "start": 101.2,
+    "end": 101.5,
+    "w": "'hui,"
+   },
+   {
+    "start": 101.62,
+    "end": 101.74,
+    "w": " tu"
+   },
+   {
+    "start": 101.74,
+    "end": 101.9,
+    "w": " peux"
+   },
+   {
+    "start": 101.9,
+    "end": 101.98,
+    "w": " l"
+   },
+   {
+    "start": 101.98,
+    "end": 102.16,
+    "w": "'avoir"
+   },
+   {
+    "start": 102.16,
+    "end": 102.38,
+    "w": " à"
+   },
+   {
+    "start": 102.38,
+    "end": 102.68,
+    "w": " seulement"
+   },
+   {
+    "start": 102.68,
+    "end": 103.02,
+    "w": " 4"
+   },
+   {
+    "start": 103.02,
+    "end": 103.28,
+    "w": " 900"
+   },
+   {
+    "start": 103.28,
+    "end": 104.26,
+    "w": " francs."
+   }
+  ]
+ },
+ {
+  "start": 107.76,
+  "end": 108.6,
+  "text": "Et ce n'est pas tout.",
+  "words": [
+   {
+    "start": 107.76,
+    "end": 107.94,
+    "w": " Et"
+   },
+   {
+    "start": 107.94,
+    "end": 108.1,
+    "w": " ce"
+   },
+   {
+    "start": 108.1,
+    "end": 108.18,
+    "w": " n"
+   },
+   {
+    "start": 108.18,
+    "end": 108.2,
+    "w": "'est"
+   },
+   {
+    "start": 108.2,
+    "end": 108.42,
+    "w": " pas"
+   },
+   {
+    "start": 108.42,
+    "end": 108.6,
+    "w": " tout."
+   }
+  ]
+ },
+ {
+  "start": 109.06,
+  "end": 111.18,
+  "text": "Je te donne des fiches de câblage à garder sur le terrain,",
+  "words": [
+   {
+    "start": 109.06,
+    "end": 109.22,
+    "w": " Je"
+   },
+   {
+    "start": 109.22,
+    "end": 109.4,
+    "w": " te"
+   },
+   {
+    "start": 109.4,
+    "end": 109.5,
+    "w": " donne"
+   },
+   {
+    "start": 109.5,
+    "end": 109.74,
+    "w": " des"
+   },
+   {
+    "start": 109.74,
+    "end": 109.84,
+    "w": " fiches"
+   },
+   {
+    "start": 109.84,
+    "end": 110.04,
+    "w": " de"
+   },
+   {
+    "start": 110.04,
+    "end": 110.36,
+    "w": " câblage"
+   },
+   {
+    "start": 110.36,
+    "end": 110.44,
+    "w": " à"
+   },
+   {
+    "start": 110.44,
+    "end": 110.64,
+    "w": " garder"
+   },
+   {
+    "start": 110.64,
+    "end": 110.82,
+    "w": " sur"
+   },
+   {
+    "start": 110.82,
+    "end": 110.98,
+    "w": " le"
+   },
+   {
+    "start": 110.98,
+    "end": 111.18,
+    "w": " terrain,"
+   }
+  ]
+ },
+ {
+  "start": 111.6,
+  "end": 113.12,
+  "text": "le fichier Excel de dimensionnement",
+  "words": [
+   {
+    "start": 111.6,
+    "end": 111.74,
+    "w": " le"
+   },
+   {
+    "start": 111.74,
+    "end": 112.04,
+    "w": " fichier"
+   },
+   {
+    "start": 112.04,
+    "end": 112.3,
+    "w": " Excel"
+   },
+   {
+    "start": 112.3,
+    "end": 112.52,
+    "w": " de"
+   },
+   {
+    "start": 112.52,
+    "end": 113.12,
+    "w": " dimensionnement"
+   }
+  ]
+ },
+ {
+  "start": 113.12,
+  "end": 115.78,
+  "text": "et l'accès à mon groupe privé pour poser toutes tes questions.",
+  "words": [
+   {
+    "start": 113.12,
+    "end": 113.58,
+    "w": " et"
+   },
+   {
+    "start": 113.58,
+    "end": 113.76,
+    "w": " l"
+   },
+   {
+    "start": 113.76,
+    "end": 113.92,
+    "w": "'accès"
+   },
+   {
+    "start": 113.92,
+    "end": 114.04,
+    "w": " à"
+   },
+   {
+    "start": 114.04,
+    "end": 114.14,
+    "w": " mon"
+   },
+   {
+    "start": 114.14,
+    "end": 114.34,
+    "w": " groupe"
+   },
+   {
+    "start": 114.34,
+    "end": 114.7,
+    "w": " privé"
+   },
+   {
+    "start": 114.7,
+    "end": 114.86,
+    "w": " pour"
+   },
+   {
+    "start": 114.86,
+    "end": 115.1,
+    "w": " poser"
+   },
+   {
+    "start": 115.1,
+    "end": 115.28,
+    "w": " toutes"
+   },
+   {
+    "start": 115.28,
+    "end": 115.46,
+    "w": " tes"
+   },
+   {
+    "start": 115.46,
+    "end": 115.78,
+    "w": " questions."
+   }
+  ]
+ },
+ {
+  "start": 116.22,
+  "end": 117.84,
+  "text": "Tu ne seras jamais abandonné.",
+  "words": [
+   {
+    "start": 116.22,
+    "end": 116.38,
+    "w": " Tu"
+   },
+   {
+    "start": 116.38,
+    "end": 116.56,
+    "w": " ne"
+   },
+   {
+    "start": 116.56,
+    "end": 116.76,
+    "w": " seras"
+   },
+   {
+    "start": 116.76,
+    "end": 117.12,
+    "w": " jamais"
+   },
+   {
+    "start": 117.12,
+    "end": 117.84,
+    "w": " abandonné."
+   }
+  ]
+ },
+ {
+  "start": 118.0,
+  "end": 119.32,
+  "text": "En tant qu'ingénieur du domaine,",
+  "words": [
+   {
+    "start": 118.0,
+    "end": 118.18,
+    "w": " En"
+   },
+   {
+    "start": 118.18,
+    "end": 118.3,
+    "w": " tant"
+   },
+   {
+    "start": 118.3,
+    "end": 118.42,
+    "w": " qu"
+   },
+   {
+    "start": 118.42,
+    "end": 118.76,
+    "w": "'ingénieur"
+   },
+   {
+    "start": 118.76,
+    "end": 118.94,
+    "w": " du"
+   },
+   {
+    "start": 118.94,
+    "end": 119.32,
+    "w": " domaine,"
+   }
+  ]
+ },
+ {
+  "start": 119.56,
+  "end": 121.54,
+  "text": "je t'accompagne personnellement.",
+  "words": [
+   {
+    "start": 119.56,
+    "end": 119.74,
+    "w": " je"
+   },
+   {
+    "start": 119.74,
+    "end": 119.86,
+    "w": " t"
+   },
+   {
+    "start": 119.86,
+    "end": 120.26,
+    "w": "'accompagne"
+   },
+   {
+    "start": 120.26,
+    "end": 121.54,
+    "w": " personnellement."
+   }
+  ]
+ },
+ {
+  "start": 129.11,
+  "end": 130.73,
+  "text": "Alors, intéressé ?",
+  "words": [
+   {
+    "start": 129.11,
+    "end": 129.51,
+    "w": " Alors,"
+   },
+   {
+    "start": 129.81,
+    "end": 130.45,
+    "w": " intéressé"
+   },
+   {
+    "start": 130.45,
+    "end": 130.73,
+    "w": " ?"
+   }
+  ]
+ },
+ {
+  "start": 130.73,
+  "end": 132.41,
+  "text": "Clique vite sur le lien en commentaire",
+  "words": [
+   {
+    "start": 130.73,
+    "end": 130.95,
+    "w": " Clique"
+   },
+   {
+    "start": 130.95,
+    "end": 131.15,
+    "w": " vite"
+   },
+   {
+    "start": 131.15,
+    "end": 131.37,
+    "w": " sur"
+   },
+   {
+    "start": 131.37,
+    "end": 131.49,
+    "w": " le"
+   },
+   {
+    "start": 131.49,
+    "end": 131.63,
+    "w": " lien"
+   },
+   {
+    "start": 131.63,
+    "end": 131.91,
+    "w": " en"
+   },
+   {
+    "start": 131.91,
+    "end": 132.41,
+    "w": " commentaire"
+   }
+  ]
+ },
+ {
+  "start": 132.41,
+  "end": 133.43,
+  "text": "pour commander ton livre.",
+  "words": [
+   {
+    "start": 132.41,
+    "end": 132.61,
+    "w": " pour"
+   },
+   {
+    "start": 132.61,
+    "end": 132.93,
+    "w": " commander"
+   },
+   {
+    "start": 132.93,
+    "end": 133.09,
+    "w": " ton"
+   },
+   {
+    "start": 133.09,
+    "end": 133.43,
+    "w": " livre."
+   }
+  ]
+ },
+ {
+  "start": 133.93,
+  "end": 134.69,
+  "text": "À très bientôt.",
+  "words": [
+   {
+    "start": 133.93,
+    "end": 134.13,
+    "w": " À"
+   },
+   {
+    "start": 134.13,
+    "end": 134.33,
+    "w": " très"
+   },
+   {
+    "start": 134.33,
+    "end": 134.69,
+    "w": " bientôt."
+   }
+  ]
+ }
+]
