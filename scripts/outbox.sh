@@ -93,3 +93,5 @@ summary=$(sql "select count(*) filter (where status = 'scheduled') as prog,
 echo "::notice::BILAN $(jq -c '.[0]' <<<"$summary")"
 # Fête du 1er décembre avancée à « maintenant » : retirer l'ancienne programmation de 10h15
 sql "delete from public.posts where media_path like '%2026-12-01-fete%' and scheduled_at = '2026-12-01T10:15:00+01:00'::timestamptz and status in ('scheduled','pending_approval');" >/dev/null || true
+# État des publications du jour
+sql "select a.name, p.scheduled_at, p.status, coalesce(p.error,'') as err from public.posts p join public.accounts a on a.id=p.account_id where p.scheduled_at::date = now()::date order by p.scheduled_at" | jq -r '.[] | "ÉTAT : \(.name) | \(.scheduled_at) | \(.status) \(.err)"' || true
