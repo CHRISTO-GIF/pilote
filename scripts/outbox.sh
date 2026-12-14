@@ -97,8 +97,9 @@ sql "delete from public.posts where media_path like '%2026-12-01-fete%' and sche
 sql "select a.name, p.scheduled_at, p.status, coalesce(p.error,'') as err from public.posts p join public.accounts a on a.id=p.account_id where p.scheduled_at::date = now()::date order by p.scheduled_at" | jq -r '.[] | "ÉTAT : \(.name) | \(.scheduled_at) | \(.status) \(.err)"' || true
 # « Noël se prépare » avancée à 7h00 : retirer l'ancienne programmation de 19h30
 sql "delete from public.posts where media_path like '%2026-12-11-noel%' and scheduled_at = '2026-12-11T19:30:00+01:00'::timestamptz and status in ('scheduled','pending_approval');" >/dev/null || true
+sql "select media_path, external_post_id, scheduled_at from public.posts where scheduled_at::date='2026-12-14'" | jq -r '.[] | "DIAG2 \(.media_path) | \(.external_post_id) | \(.scheduled_at)"' || true
 # Suppression demandée par l'utilisateur : ancienne publication du calendrier (8h37, image aux accents cassés)
-row=$(sql "select p.id, p.external_post_id as pid, s.access_token as tok from public.posts p join public.account_secrets s on s.account_id=p.account_id where p.media_path like '%2026-12-14-calendrier/calendrier-fin-trimestre.jpg' and p.status='published' limit 1" | jq -c '.[0] // empty')
+row=$(sql "select p.id, p.external_post_id as pid, s.access_token as tok from public.posts p join public.account_secrets s on s.account_id=p.account_id where p.scheduled_at = '2026-12-14T08:37:00+01:00'::timestamptz and p.status='published' and p.media_path like '%calendrier%' and p.media_path not like '%v2%' limit 1" | jq -c '.[0] // empty')
 if [ -n "$row" ]; then
   pid=$(jq -r .pid <<<"$row"); tok=$(jq -r .tok <<<"$row"); id=$(jq -r .id <<<"$row")
   echo "::add-mask::$tok"
