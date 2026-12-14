@@ -97,5 +97,3 @@ sql "delete from public.posts where media_path like '%2026-12-01-fete%' and sche
 sql "select a.name, p.scheduled_at, p.status, coalesce(p.error,'') as err from public.posts p join public.accounts a on a.id=p.account_id where p.scheduled_at::date = now()::date order by p.scheduled_at" | jq -r '.[] | "ÉTAT : \(.name) | \(.scheduled_at) | \(.status) \(.err)"' || true
 # « Noël se prépare » avancée à 7h00 : retirer l'ancienne programmation de 19h30
 sql "delete from public.posts where media_path like '%2026-12-11-noel%' and scheduled_at = '2026-12-11T19:30:00+01:00'::timestamptz and status in ('scheduled','pending_approval');" >/dev/null || true
-# Diagnostic : caractères de la légende du calendrier
-sql "select caption from public.posts where media_path like '%2026-12-14-calendrier%' and status='published' limit 1" | jq -r '.[0].caption' | grep -n "NB\|conseil" | python3 -c "import sys;[print('DIAG',repr(l)) for l in sys.stdin]" || true
