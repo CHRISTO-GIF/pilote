@@ -1,0 +1,89 @@
+[
+ {
+  "start": 1.06,
+  "end": 13.2,
+  "text": "Pour la première fois, je chante avant de le laisser, je peux chanter avant de chanter.",
+  "words": [
+   {
+    "start": 1.06,
+    "end": 1.7,
+    "w": " Pour"
+   },
+   {
+    "start": 1.7,
+    "end": 2.16,
+    "w": " la"
+   },
+   {
+    "start": 2.16,
+    "end": 2.8,
+    "w": " première"
+   },
+   {
+    "start": 2.8,
+    "end": 3.4,
+    "w": " fois,"
+   },
+   {
+    "start": 9.3,
+    "end": 9.48,
+    "w": " je"
+   },
+   {
+    "start": 9.48,
+    "end": 9.9,
+    "w": " chante"
+   },
+   {
+    "start": 9.9,
+    "end": 10.46,
+    "w": " avant"
+   },
+   {
+    "start": 10.46,
+    "end": 10.78,
+    "w": " de"
+   },
+   {
+    "start": 10.78,
+    "end": 10.98,
+    "w": " le"
+   },
+   {
+    "start": 10.98,
+    "end": 11.34,
+    "w": " laisser,"
+   },
+   {
+    "start": 11.6,
+    "end": 11.8,
+    "w": " je"
+   },
+   {
+    "start": 11.8,
+    "end": 12.1,
+    "w": " peux"
+   },
+   {
+    "start": 12.1,
+    "end": 12.48,
+    "w": " chanter"
+   },
+   {
+    "start": 12.48,
+    "end": 12.88,
+    "w": " avant"
+   },
+   {
+    "start": 12.88,
+    "end": 13.16,
+    "w": " de"
+   },
+   {
+    "start": 13.16,
+    "end": 13.2,
+    "w": " chanter."
+   }
+  ]
+ }
+]
