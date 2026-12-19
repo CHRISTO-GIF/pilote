@@ -56,6 +56,7 @@ for dir in outbox/*/; do
     title=$(jq -r .title <<<"$p"); caption=$(jq -r .caption <<<"$p")
 
     tags=$(jq -r '[.tags[] | "\"" + . + "\""] | join(",")' <<<"$p")
+    reel=$(jq -r '.reel // false' <<<"$p")
     exists=$(sql "select count(*)::int as c from public.posts where account_id = '$acc_id' and scheduled_at = '$at'::timestamptz" | jq -r '.[0].c')
     if [ "$exists" != "0" ]; then
       # Mise à jour du texte et de l'image tant que la publication n'est pas partie
@@ -69,8 +70,8 @@ for dir in outbox/*/; do
            insert into public.content_items (user_id, title, body, media_path, media_type, tags, use_count, last_used_at)
            values ('$uid', \$t\$${title}\$t\$, \$c\$${caption}\$c\$, '$path', '$mtype', '{${tags}}', 1, now())
            returning id)
-         insert into public.posts (user_id, account_id, content_item_id, caption, media_path, media_type, scheduled_at, status)
-         select '$uid', '$acc_id', item.id, \$c\$${caption}\$c\$, '$path', '$mtype', '$at'::timestamptz, 'scheduled' from item" >/dev/null
+         insert into public.posts (user_id, account_id, content_item_id, caption, media_path, media_type, scheduled_at, status, as_reel)
+         select '$uid', '$acc_id', item.id, \$c\$${caption}\$c\$, '$path', '$mtype', '$at'::timestamptz, 'scheduled', $reel from item" >/dev/null
     echo "Programmée sur « $acc_name » pour $at : $title"
   done
 done

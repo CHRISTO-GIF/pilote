@@ -17,6 +17,7 @@ type Post = {
   media_path: string | null;
   media_type: "image" | "video" | null;
   attempts: number;
+  as_reel: boolean | null;
 };
 
 Deno.serve(async (req) => {
@@ -34,7 +35,7 @@ Deno.serve(async (req) => {
 
   let q = admin
     .from("posts")
-    .select("id, user_id, account_id, caption, media_path, media_type, attempts")
+    .select("id, user_id, account_id, caption, media_path, media_type, attempts, as_reel")
     .eq("status", "scheduled")
     .lte("scheduled_at", new Date().toISOString())
     .order("scheduled_at")
@@ -109,5 +110,6 @@ async function publishOne(post: Post): Promise<string> {
     caption: post.caption,
     mediaUrl: publicMediaUrl(post.media_path),
     mediaType: post.media_type,
+    asReel: !!post.as_reel,
   });
 }

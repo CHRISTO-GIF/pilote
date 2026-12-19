@@ -9,6 +9,7 @@ export type PublishInput = {
   caption: string;
   mediaUrl: string | null;
   mediaType: MediaType;
+  asReel?: boolean;
 };
 
 /** Quels types de contenu chaque plateforme accepte dans ce MVP. */
@@ -115,6 +116,7 @@ async function publishFacebook(i: PublishInput): Promise<string> {
     });
     return r.post_id ?? r.id;
   }
+  if (i.mediaType === "video" && i.asReel) return await publishFacebookReel(i);
   if (i.mediaType === "video") {
     const r = await graphPost(`/${i.externalId}/videos`, {
       file_url: i.mediaUrl!, description: i.caption, access_token: i.token,
@@ -123,6 +125,27 @@ async function publishFacebook(i: PublishInput): Promise<string> {
   }
   const r = await graphPost(`/${i.externalId}/feed`, { message: i.caption, access_token: i.token });
   return r.id;
+}
+
+/** Reel Facebook : démarrer, envoyer la vidéo par son URL, puis publier. */
+async function publishFacebookReel(i: PublishInput): Promise<string> {
+  const start = await graphPost(`/${i.externalId}/video_reels`, { upload_phase: "start", access_token: i.token });
+  const videoId: string = start.video_id;
+  const uploadUrl: string = start.upload_url ??
+    `https://rupload.facebook.com/video-upload/${Deno.env.get("META_GRAPH_VERSION") ?? "v23.0"}/${videoId}`;
+  const up = await fetch(uploadUrl, {
+    method: "POST",
+    headers: { Authorization: `OAuth ${i.token}`, file_url: i.mediaUrl! },
+  });
+  const upData = await up.json().catch(() => ({}));
+  if (!up.ok || upData.error || upData.success === false) {
+    throw new Error(`Reel : envoi de la vidéo refusé (${upData.error?.message ?? up.status})`);
+  }
+  await graphPost(`/${i.externalId}/video_reels`, {
+    upload_phase: "finish", video_id: videoId, video_state: "PUBLISHED",
+    description: i.caption, access_token: i.token,
+  });
+  return videoId;
 }
 
 async function publishInstagram(i: PublishInput): Promise<string> {
