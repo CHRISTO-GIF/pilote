@@ -10,6 +10,7 @@ export type PublishInput = {
   mediaUrl: string | null;
   mediaType: MediaType;
   asReel?: boolean;
+  asStory?: boolean;
 };
 
 /** Quels types de contenu chaque plateforme accepte dans ce MVP. */
@@ -116,6 +117,7 @@ async function publishFacebook(i: PublishInput): Promise<string> {
     });
     return r.post_id ?? r.id;
   }
+  if (i.mediaType === "video" && i.asStory) return await publishFacebookStory(i);
   if (i.mediaType === "video" && i.asReel) return await publishFacebookReel(i);
   if (i.mediaType === "video") {
     const r = await graphPost(`/${i.externalId}/videos`, {
@@ -146,6 +148,26 @@ async function publishFacebookReel(i: PublishInput): Promise<string> {
     description: i.caption, access_token: i.token,
   });
   return videoId;
+}
+
+// Story vidéo de Page : même envoi en trois temps que le Reel, sur /video_stories
+async function publishFacebookStory(i: PublishInput): Promise<string> {
+  const start = await graphPost(`/${i.externalId}/video_stories`, { upload_phase: "start", access_token: i.token });
+  const videoId: string = start.video_id;
+  const uploadUrl: string = start.upload_url ??
+    `https://rupload.facebook.com/video-upload/${Deno.env.get("META_GRAPH_VERSION") ?? "v23.0"}/${videoId}`;
+  const up = await fetch(uploadUrl, {
+    method: "POST",
+    headers: { Authorization: `OAuth ${i.token}`, file_url: i.mediaUrl! },
+  });
+  const upData = await up.json().catch(() => ({}));
+  if (!up.ok || upData.error || upData.success === false) {
+    throw new Error(`Story : envoi de la vidéo refusé (${upData.error?.message ?? up.status})`);
+  }
+  const fin = await graphPost(`/${i.externalId}/video_stories`, {
+    upload_phase: "finish", video_id: videoId, access_token: i.token,
+  });
+  return fin.post_id ?? videoId;
 }
 
 async function publishInstagram(i: PublishInput): Promise<string> {
